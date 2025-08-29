@@ -1,0 +1,97 @@
+body{
+    font-family:sans-serif;
+}
+
+.top_container{     /*container to have the navs in*/
+    display: flex;
+    justify-content: space-between;
+}
+.left{              /*left part that took most time because it didn't want to sit right*/
+    display: flex;
+    position: relative; 
+    margin-right: 40%;
+  
+
+    nav ul{
+        display: flex;
+        list-style: none;
+    }
+
+    nav ul li{
+    margin-left: 15px;
+    }
+    nav ul li a{
+        color:rgb(0, 0, 0);
+        text-decoration: none;
+    }
+    nav ul li a:hover{
+        text-decoration: underline;
+    }
+}
+
+.right{             /*right part for the nav*/
+    display: flex;
+    position: relative;
+    margin-left: 20%;
+    margin: right 30px;
+
+
+    nav ul{
+    display: flex;
+    list-style: none;
+    }
+
+    nav ul li{
+    margin-left: 15px;
+    } 
+    nav ul li a{
+    color:rgb(0, 0, 0);
+    text-decoration: none;
+    }
+
+    nav ul li a:hover{
+        text-decoration: underline;
+    }
+
+}
+
+.center_container{              /*center container to keep the logo seperet from the navs*/
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+h1 span{                /*logo spasing and placement*/
+    font-size: 75px;
+    text-align: center;
+    display:inline-block;
+    padding-top: 30%;
+    margin: 5px;
+    
+}
+h1 span.G{              /*colors for each letter*/
+    color:#4285F4;
+}
+h1 span.o{
+    color: #DB4437;
+}
+h1 span.o2{
+    color: #F4B400;
+}
+h1 span.g{
+    color:#4285F4;
+}
+h1 span.l{
+    color: #0F9D58;
+}
+h1 span.e{
+    color: #DB4437; 
+}
+
+.serch{             /*simple serch button that i didn't have time to fix the issue of the text limiting the width of it */
+    display: flex;
+    width: 300px;
+    justify-content: center;
+    align-items: center;
+}
